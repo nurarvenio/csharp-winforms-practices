@@ -1,0 +1,10 @@
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\bin\Debug\12-age-checker.exe.config
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\bin\Debug\12-age-checker.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\bin\Debug\12-age-checker.pdb
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\12-age-checker.csproj.AssemblyReference.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\_12_age_checker.Form1.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\_12_age_checker.Properties.Resources.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\12-age-checker.csproj.GenerateResource.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\12-age-checker.csproj.CoreCompileInputs.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\12-age-checker.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\12-age-checker\obj\Debug\12-age-checker.pdb
