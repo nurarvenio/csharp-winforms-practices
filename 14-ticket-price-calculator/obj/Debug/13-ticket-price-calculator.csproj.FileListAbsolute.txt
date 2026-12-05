@@ -1,0 +1,10 @@
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\bin\Debug\13-ticket-price-calculator.exe.config
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\bin\Debug\13-ticket-price-calculator.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\bin\Debug\13-ticket-price-calculator.pdb
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\13-ticket-price-calculator.csproj.AssemblyReference.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\_13_ticket_price_calculator.Form1.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\_13_ticket_price_calculator.Properties.Resources.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\13-ticket-price-calculator.csproj.GenerateResource.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\13-ticket-price-calculator.csproj.CoreCompileInputs.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\13-ticket-price-calculator.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\13-ticket-price-calculator\obj\Debug\13-ticket-price-calculator.pdb
