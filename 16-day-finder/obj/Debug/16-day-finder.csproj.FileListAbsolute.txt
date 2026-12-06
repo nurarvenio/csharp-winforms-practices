@@ -1,0 +1,10 @@
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\bin\Debug\16-day-finder.exe.config
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\bin\Debug\16-day-finder.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\bin\Debug\16-day-finder.pdb
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\16-day-finder.csproj.AssemblyReference.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\_16_day_finder.Form1.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\_16_day_finder.Properties.Resources.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\16-day-finder.csproj.GenerateResource.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\16-day-finder.csproj.CoreCompileInputs.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\16-day-finder.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\16-day-finder\obj\Debug\16-day-finder.pdb
