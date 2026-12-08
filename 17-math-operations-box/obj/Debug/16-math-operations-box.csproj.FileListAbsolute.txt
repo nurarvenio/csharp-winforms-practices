@@ -1,0 +1,10 @@
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\bin\Debug\16-math-operations-box.exe.config
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\bin\Debug\16-math-operations-box.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\bin\Debug\16-math-operations-box.pdb
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\16-math-operations-box.csproj.AssemblyReference.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\_16_math_operations_box.Form1.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\_16_math_operations_box.Properties.Resources.resources
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\16-math-operations-box.csproj.GenerateResource.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\16-math-operations-box.csproj.CoreCompileInputs.cache
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\16-math-operations-box.exe
+C:\Users\esma\Desktop\csharp-winforms-practices\16-math-operations-box\obj\Debug\16-math-operations-box.pdb
